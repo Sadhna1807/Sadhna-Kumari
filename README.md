@@ -100,7 +100,7 @@ B.Tech Information Technology Student | 2027 Graduate | Software Engineer
 
 ---
 
-## 📊 GitHub Statistics
+<!-- ## 📊 GitHub Statistics
 
 <p align="center">
   <img height="180em" src="https://github-readme-stats.vercel.app/api?username=Sadhna1807&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
@@ -111,7 +111,7 @@ B.Tech Information Technology Student | 2027 Graduate | Software Engineer
   <img src="https://streak-stats.demolab.com?user=Sadhna1807&theme=tokyonight&hide_border=true" />
 </p>
 
----
+--- -->
 
 ## 🏆 Coding Profiles
 
