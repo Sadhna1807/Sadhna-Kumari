@@ -116,13 +116,13 @@ B.Tech CSE Student | 2027 Graduate | Software Engineer
 ## 🏆 Coding Profiles
 
 <p align="left">
-  <a href="YOUR_LEETCODE_PROFILE_LINK">
+  <a href="https://leetcode.com/u/sadhnaojha2003/">
     <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" />
   </a>
-  <a href="YOUR_GFG_PROFILE_LINK">
+  <a href="https://www.geeksforgeeks.org/profile/sadhnaohouf?tab=activity">
     <img src="https://img.shields.io/badge/GeeksforGeeks-2F8D46?style=for-the-badge&logo=geeksforgeeks&logoColor=white" />
   </a>
-  <a href="YOUR_HACKERRANK_PROFILE_LINK">
+  <a href="[YOUR_HACKERRANK_PROFILE_LINK](https://www.hackerrank.com/profile/sadhnaojha2003)">
     <img src="https://img.shields.io/badge/HackerRank-2EC866?style=for-the-badge&logo=hackerrank&logoColor=white" />
   </a>
 </p>
@@ -132,7 +132,7 @@ B.Tech CSE Student | 2027 Graduate | Software Engineer
 ## 🤝 Connect With Me
 
 <p align="left">
-  <a href="YOUR_LINKEDIN_PROFILE_LINK">
+  <a href="www.linkedin.com/in/sadhnakumari2003">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
   <a href="https://github.com/Sadhna1807">
