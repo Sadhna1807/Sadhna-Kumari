@@ -4,7 +4,7 @@
 <h1 align="center">Hi 👋, I'm Sadhna Kumari</h1>
 
 <h3 align="center">
-B.Tech CSE Student | 2027 Graduate | Software Engineer
+B.Tech Information Technology Student | 2027 Graduate | Software Engineer
 </h3>
 
 <p align="center">
@@ -21,7 +21,7 @@ B.Tech CSE Student | 2027 Graduate | Software Engineer
 
 ## 👩‍💻 About Me
 
-- 🎓 B.Tech Computer Science Engineering student, graduating in 2027.
+- 🎓 B.Tech Information Technology Engineering student, graduating in 2027.
 - 💻 Interested in Software Engineering and Full Stack Development.
 - 🧠 Practicing Data Structures and Algorithms.
 - 🚀 Building applications using the MERN stack.
